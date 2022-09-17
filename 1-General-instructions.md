@@ -67,12 +67,6 @@ There are a few parameters can be routinely useful for a general usage:
 [FRCMap, PANELs, RSM, absolute_value, SR_convolve_rsf] = PANEL(stackSR,'LRstack',stackLR,'pixelSize',20/1000,'boundaryintensity',15,'skip',2);
 ```
 
-- `mapping0143`, whether use 1/7 threshold (but not recommended). 
-
-```matlab
-[FRCMap, PANELs, RSM, absolute_value, SR_convolve_rsf] = PANEL(stackSR,'LRstack',stackLR,'pixelSize',20/1000,'boundaryintensity',15,'skip',2,'mapping0143',false);
-```
-
 ## An example
 
 - Provided example: High-density 2D-SMLM challenge 
