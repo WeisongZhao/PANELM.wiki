@@ -1,6 +1,6 @@
 ## The most important parameter
 
-Although there are many parameters exposed in the api, most of them should stay as default.
+Although there are many parameters exposed in the API, most of them should stay as default.
 
 A few of them are useful, but require no adjustment:
 
