@@ -18,8 +18,7 @@ This parameter should be selected to remove background area calculation but avoi
 
 Although the rFRC allows evaluation at the pixel level, the most delicate scale of detectable errors can only reach the highest resolution allowed by the system, which satisfies the Nyquist-Shannon sampling theorem. Thus, the smallest error should be larger than 3 × 3 pixels. Therefore, we can skip `2~4` pixels for each rolling operation to accelerate the mapping calculation `4~16` times. The rFRC map can be resized to the original image size by a interpolation for better visualization.
 
-![sl4-2](https://user-images.githubusercontent.com/38429821/190861653-cacd71da-c925-4ab0-b35b-ea783ea46071.png)
-
+![sl4-2](https://user-images.githubusercontent.com/38429821/190867538-53ecdde3-7216-4cb7-89ec-19f96fd1f4c8.png)
 
 
 ## The color maps for visualization 
