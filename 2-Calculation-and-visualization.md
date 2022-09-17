@@ -9,12 +9,12 @@ A few of them are useful, but require no adjustment:
 
 There are only two parameters should be adjusted according to your data and specific usage.
 
-The first one is the `boundaryintensity`:
+### The first one is the `boundaryintensity`
 
 ![sl4](https://user-images.githubusercontent.com/38429821/190861628-74d59940-d302-47bc-89c5-3e06f01bfaff.png)
 This parameter should be selected to remove background area calculation but avoiding to overfilter the image content.
 
-### The last one is the `skip`:
+### The last one is the `skip`
 
 Although the rFRC allows evaluation at the pixel level, the most delicate scale of detectable errors can only reach the highest resolution allowed by the system, which satisfies the Nyquist-Shannon sampling theorem. Thus, the smallest error should be larger than 3 × 3 pixels. Therefore, we can skip `2~4` pixels for each rolling operation to accelerate the mapping calculation `4~16` times. The rFRC map can be resized to the original image size by a interpolation for better visualization.
 
