@@ -1,5 +1,7 @@
 This part will introduce the basic usage of the PANEL MATLAB library.
 
+## Basic usage
+
 There are three subfolders in the PANELM folder: `Utils`, `RSM`, and `fSNR`, in which the `RSM` is for 
 resolution scaled error mapping feature; `fSNR` is for rFRC mapping feature; and `Utils` is for PANEL 
 merging. The `PANEL.m` in the main folder is the major function for applying PANEL.
@@ -17,25 +19,61 @@ If the corresponding tasks satisfy both two conditions, i.e., (i) belonging to 2
 [FRCMap, PANELs, RSM, absolute_value, SR_convolve_rsf] = PANEL(stackSR,'LRstack',stackLR);
 ```
 
-- Advance usages: modify configurations corresponding to the data
+## Parameters
+
+- Advanced usages: modify configurations corresponding to the data
 
 ```matlab
-%LRstack  |  the corresponding LR input {default: zeros(size(SRstack))}
-%lowdose  |  whether the input LR is under low SNR {default: false}
-%preblur2LR  |  the pre Gaussian filter size on the input LR {default: 3}
-%pixelSize  |  pixel size in micron {default: 0.0325}
-%boundaryintensity  | background intensity (0~255 range, 8bit) {default: 5}
-%EnableRSM  |  if estimate the RSM {default: true}
-%IS3D  |  if the input SR is 3D {default: false}
+%LRstack               |  the corresponding LR input {default: zeros(size(SRstack))}
+%lowdose               |  whether the input LR is under low SNR {default: false}
+%preblur2LR            |  the pre Gaussian filter size on the input LR {default: 3}
+%pixelSize             |  pixel size in micron {default: 0.0325}
+%boundaryintensity     | background intensity (0~255 range, 8bit) {default: 5}
+%EnableRSM             |  if estimate the RSM {default: true}
+%IS3D                  |  if the input SR is 3D {default: false}
 %-----------rFRC----------------
-%driftCorrection  |  if do drift correction {default: false}
-%blocksize  |  rFRC block size {default: 64}
-%skip  |  skip size to accelerate {default: 1}
-%enableSingleFrame  |  whether enable single frame FRC {default: false}
-%boundary  |  whether calculate background {default: true}
-%amedianfilter  |  whether do adaptive filter after rFRC mapping {default: true}
-%EnableOstu  |  whether enable otsu filter in PANEL merging {default: true}
+%driftCorrection       |  if do drift correction {default: false}
+%blocksize             |  rFRC block size {default: 64}
+%skip                  |  skip size to accelerate {default: 1}
+%enableSingleFrame     |  whether enable single frame FRC {default: false}
+%IF_adaptive_boundary  |  whether adaptive background threshold {default: false}
+%boundary              |  whether calculate background {default: true}
+%amedianfilter         |  whether do adaptive filter after rFRC mapping {default: true}
+%EnableOstu            |  whether enable otsu filter in PANEL merging {default: true}
 ```
+There are a few parameters can be routinely useful for a general usage:
+
+- `LRstack`, a wide-field reference input for the RSM estimation. 
+
+```matlab
+[FRCMap, PANELs, RSM, absolute_value, SR_convolve_rsf] = PANEL(stackSR,'LRstack',stackLR);
+```
+
+- `pixelSize`, pixel size of your image (in μm). 
+
+```matlab
+[FRCMap, PANELs, RSM, absolute_value, SR_convolve_rsf] = PANEL(stackSR,'LRstack',stackLR,'pixelSize',20/1000);
+```
+
+- `boundaryintensity`, background threshold (in 8bit scale, 0~255). 
+
+```matlab
+[FRCMap, PANELs, RSM, absolute_value, SR_convolve_rsf] = PANEL(stackSR,'LRstack',stackLR,'pixelSize',20/1000,'boundaryintensity',15);
+```
+
+- `skip`, skip size to accelerate (`1~4` is recommended for `1~16` times faster running time). 
+
+```matlab
+[FRCMap, PANELs, RSM, absolute_value, SR_convolve_rsf] = PANEL(stackSR,'LRstack',stackLR,'pixelSize',20/1000,'boundaryintensity',15,'skip',2);
+```
+
+- `mapping0143`, whether use 1/7 threshold (but not recommended). 
+
+```matlab
+[FRCMap, PANELs, RSM, absolute_value, SR_convolve_rsf] = PANEL(stackSR,'LRstack',stackLR,'pixelSize',20/1000,'boundaryintensity',15,'skip',2,'mapping0143',false);
+```
+
+## An example
 
 - Provided example: High-density 2D-SMLM challenge 
 ```matlab
