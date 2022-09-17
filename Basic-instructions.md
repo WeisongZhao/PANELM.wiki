@@ -28,7 +28,7 @@ If the corresponding tasks satisfy both two conditions, i.e., (i) belonging to 2
 %lowdose               |  whether the input LR is under low SNR {default: false}
 %preblur2LR            |  the pre Gaussian filter size on the input LR {default: 3}
 %pixelSize             |  pixel size in micron {default: 0.0325}
-%boundaryintensity     | background intensity (0~255 range, 8bit) {default: 5}
+%boundaryintensity     |  background intensity (0~255 range, 8bit) {default: 5}
 %EnableRSM             |  if estimate the RSM {default: true}
 %IS3D                  |  if the input SR is 3D {default: false}
 %-----------rFRC----------------
