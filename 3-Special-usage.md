@@ -1,3 +1,11 @@
+## Reconstruction evaluation against ground-truth
+
+```matlab
+stackSR(:,:,1) = imreadstack('groundtruth.tif');
+stackSR(:,:,2) = imreadstack('reconstruction.tif');
+[FRCMap, PANELs, RSM, absolute_value, SR_convolve_rsf] = PANEL(stackSR,'pixelSize',20/1000,'boundaryintensity',15);
+```
+
 ## Single frame rFRC mapping 
 
 ### In optical imaging
