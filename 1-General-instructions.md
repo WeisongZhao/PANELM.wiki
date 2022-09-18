@@ -67,6 +67,21 @@ There are a few parameters can be routinely useful for a general usage:
 [FRCMap, PANELs, RSM, absolute_value, SR_convolve_rsf] = PANEL(stackSR,'LRstack',stackLR,'pixelSize',20/1000,'boundaryintensity',15,'skip',2);
 ```
 
+- ATTENTION: 
+The 3D dataset should be pre-normalized as [0~1], and slice-by-slice as input of PANEL.
+
+```matlab
+stack3DSRodd = imreadstack('Your 3D DATA-odd.tif');
+stack3DSReven = imreadstack('Your 3D DATA-even.tif');
+stack3DSReven = stack3DSReven./max(stack3DSReven(:));
+stack3DSRodd = stack3DSRodd./max(stack3DSRodd(:));
+for i = 1:size(stack3DSRodd,3)
+    stackSR(:,:,1) = stack3DSReven(:,:,i);
+    stackSR(:,:,2) = stack3DSRodd(:,:,i);
+    [FRCMap(:,:,i), PANELs(:,:,i), RSM(:,:,i), absolute_value(:,i), SR_convolve_rsf(:,:,i)] = PANEL(stackSR,'pixelSize',20/1000,'boundaryintensity',15);
+end
+```
+
 ## An example
 
 - Provided example: High-density 2D-SMLM challenge 
