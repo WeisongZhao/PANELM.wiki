@@ -12,6 +12,9 @@ There are only two parameters should be adjusted according to your data and spec
 ### The first one is the `boundaryintensity`
 
 ![sl4](https://user-images.githubusercontent.com/38429821/190861628-74d59940-d302-47bc-89c5-3e06f01bfaff.png)
+
+Scale bar: 5μm.
+
 This parameter should be selected to remove background area calculation but avoiding to overfilter the image content.
 
 ### The last one is the `skip`
