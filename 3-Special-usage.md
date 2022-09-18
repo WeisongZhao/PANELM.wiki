@@ -1,10 +1,13 @@
 ## Reconstruction evaluation against ground-truth
 
+The rFRC map can also be treated as a generalized metric, similar to the structural similarity (SSIM), further quantifying the difference between the reconstruction and ground truth.
+
 ```matlab
 stackSR(:,:,1) = imreadstack('groundtruth.tif');
 stackSR(:,:,2) = imreadstack('reconstruction.tif');
 [FRCMap, PANELs, RSM, absolute_value, SR_convolve_rsf] = PANEL(stackSR,'pixelSize',20/1000,'boundaryintensity',15);
 ```
+![sl4-4](https://user-images.githubusercontent.com/38429821/190902979-648eb240-9b2b-43c5-906f-ca0f63db0dbb.png)
 
 ## Single frame rFRC mapping 
 
