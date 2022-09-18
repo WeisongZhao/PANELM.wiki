@@ -28,7 +28,7 @@ The user can directly create the image pair using following scripts:
 ```matlab
 clear;
 input = imreadstack('488_MITOTRACKER GREEN_11-1.tif');
-for i = 1 : 10
+for i = 1 : 2 : 10
     inputv1 = double(input) + rand(size(input))*i*max(input(:))/100;
     inputv2 = double(input) + rand(size(input))*i*max(input(:))/100;
     imwritestack((inputv1), ['488_MITOTRACKER GREEN_11-Gaussian',num2str(i),'percent-v1.tif'])
