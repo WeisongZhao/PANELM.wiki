@@ -36,4 +36,4 @@ In addition to the sJet colormap, we also provided another alternative colormap,
 
 The user can find here, the [sJet.lut](https://github.com/WeisongZhao/PANELM/raw/main/Utils/sJet.lut download="sJet.lut") and [bJet.lut](https://github.com/WeisongZhao/PANELM/raw/main/Utils/bJet.lut) at here.
 
-<a href="[/user/test/xxxx.jpg](https://github.com/WeisongZhao/PANELM/raw/main/Utils/sJet.lut)" download="sJet.lut">sJet.lut</a>
+<a href="https://github.com/WeisongZhao/PANELM/raw/main/Utils/sJet.lut" download="sJet.lut">sJet.lut</a>
