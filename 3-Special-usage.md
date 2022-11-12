@@ -41,7 +41,7 @@ For determination of the added noise amplitude, we tested the single-frame rFRC 
 ![sl17](https://user-images.githubusercontent.com/38429821/190862578-5a8b3278-add0-44be-b589-cc6426657e44.png)
 
 
-## Using 1/7 hard threshold
+## Using 1/7 hard threshold for MINFLUX images
 
 - `mapping0143`, whether use 1/7 threshold (recommended for the two-step filtered MINFLUX image). 
 
