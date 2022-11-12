@@ -43,7 +43,7 @@ For determination of the added noise amplitude, we tested the single-frame rFRC 
 
 ## Using 1/7 hard threshold
 
-- `mapping0143`, whether use 1/7 threshold (but not recommended). 
+- `mapping0143`, whether use 1/7 threshold (recommend for the two-step filtered MINFLUX image). 
 
 ```matlab
 [FRCMap, PANELs, RSM, absolute_value, SR_convolve_rsf] = PANEL(stackSR,'pixelSize',20/1000,'boundaryintensity',15,'mapping0143',true);
