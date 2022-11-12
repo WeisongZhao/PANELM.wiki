@@ -42,6 +42,7 @@ For determination of the added noise amplitude, we tested the single-frame rFRC 
 
 
 ## Using 1/7 hard threshold for MINFLUX images
+Because the MINFLUX images are commonly generated with a two-step filter, the image contains limited structural content, inducing large distance between the image-pair. Plus to avoid conservative resolution estimation, we recommend the 1/7 threshold for evaluating MINFLUX data.
 
 - `mapping0143`, whether use 1/7 threshold (recommended for the two-step filtered MINFLUX image). 
 
