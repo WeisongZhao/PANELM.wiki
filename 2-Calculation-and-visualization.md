@@ -11,7 +11,7 @@ There are only two parameters should be adjusted according to your data and spec
 
 ### The first one is the `boundaryintensity`
 
-![sl4](https://user-images.githubusercontent.com/38429821/190861628-74d59940-d302-47bc-89c5-3e06f01bfaff.png)
+![sl4](https://github.com/WeisongZhao/PANELM/assets/38429821/7765e883-b1a9-472e-9302-5a693f849010)
 
 Scale bar: 5μm.
 
@@ -21,8 +21,7 @@ This parameter should be selected to remove background area calculation but avoi
 
 Although the rFRC allows evaluation at the pixel level, the most delicate scale of detectable errors can only reach the highest resolution allowed by the system, which satisfies the Nyquist-Shannon sampling theorem. Thus, the smallest error should be larger than 3 × 3 pixels. Therefore, we can skip `2~4` pixels for each rolling operation to accelerate the mapping calculation `4~16` times. The rFRC map will be resized to the original image size by a interpolation for better visualization.
 
-![sl4-2](https://user-images.githubusercontent.com/38429821/190867538-53ecdde3-7216-4cb7-89ec-19f96fd1f4c8.png)
-
+![sl4-2](https://github.com/WeisongZhao/PANELM/assets/38429821/4a236226-43f6-480e-b3ca-7a39b8f0eaae)
 
 ## The color maps for visualization 
 
@@ -32,6 +31,6 @@ First, because human eyes are more sensitive to green color, we use green to hig
 
 In addition to the sJet colormap, we also provided another alternative colormap, i.e., Jet with the black zone (bJet, middle panel) while using red color to represent large magnitude. The readers are encouraged to try these colormaps and select their favorite ones.
 
-![sl4-3](https://user-images.githubusercontent.com/38429821/190861679-8944c5a8-43d7-49c3-94ff-5f94f3d615c3.png)
+![sl4-3](https://github.com/WeisongZhao/PANELM/assets/38429821/c1583d91-87c8-44a9-9b2c-b53f8c664163)
 
 The user can find here, the [sJet.lut](https://github.com/WeisongZhao/PANELM/blob/main/Utils/sJet.lut) and [bJet.lut](https://github.com/WeisongZhao/PANELM/blob/main/Utils/bJet.lut) at here. Please right click the file name and then "save target as" to download the file to your local drive. 
